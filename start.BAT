@@ -1,0 +1,1 @@
+java -Djava.library.path="C:\Users\Alex\Deskstop\opencv\build\java\x64" -cp "out;svm\lib\opencv-4110.jar" svm.SVM
